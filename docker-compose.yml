@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  global-accord-app:
+    build: .
+    ports:
+      - "8000:8000"  # Expose the web port
+    volumes:
+      - ./stores:/app/stores
+      - ./data:/app/data
+      - ./templates:/app/templates
+      - ./app.py:/app/app.py
+    environment:
+      - HF_HOME=/tmp/hf_cache
+    # Start the Uvicorn Web Server
+    command: uvicorn app:app --host 0.0.0.0 --port 8000

@@ -1,0 +1,15 @@
+langchain
+langchain-community
+langchain-chroma
+langchain-huggingface
+chromadb
+# Pinning pydantic to v1 as requested in your initial notebook setup
+pydantic==1.10.11
+transformers
+sentence-transformers
+tqdm
+pypdf
+fastapi
+uvicorn
+python-multipart
+jinja2
