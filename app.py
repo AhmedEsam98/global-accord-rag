@@ -102,7 +102,7 @@ async def get_response(query: str = Form(...)):
     }
 
 if __name__ == "__main__":
-    print("Starting Global Accord RAG Server...")
+    print("Starting SDG & Paris Agreement Assistant Server...")
     
     # FIX: We print localhost so it is clickable in your terminal
     print(f"Access the app at http://localhost:8000") 

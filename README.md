@@ -1,4 +1,4 @@
-# Modular RAG Pipeline with Docker
+# SDG & Paris Agreement Assistant
 
 This project implements a Retrieval-Augmented Generation (RAG) pipeline that ingests PDF documents, chunks them, embeds them using HuggingFace models, and stores them in a Chroma vector database. It includes an advanced merged retriever to search across multiple document stores simultaneously.
 
